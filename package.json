@@ -1,7 +1,7 @@
 {
-  "name": "playwright-qa-automation",
+  "name": "playwright-automation",
   "version": "1.0.0",
-  "description": "QA automation framework using Playwright for Adobe XD prototype testing",
+  "description": "Automation framework using Playwright for Adobe XD prototype testing",
 
   "scripts": {
     "test": "playwright test",
@@ -15,7 +15,6 @@
     "playwright",
     "automation",
     "testing",
-    "qa",
     "adobe-xd",
     "typescript"
   ],
