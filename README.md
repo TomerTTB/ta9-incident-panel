@@ -1,4 +1,4 @@
-# Adobe XD Prototype Testing Framework
+# TA9 Incident Panel Automation
 
 <div align="left">
 
@@ -12,7 +12,7 @@
 
 ## 🎯 Overview
 
-A comprehensive automation framework built with **Playwright** and **TypeScript** for testing Adobe XD prototype pages. This project demonstrates professional test automation practices using the **Page Object Model** pattern, providing reliable cross-browser testing with detailed reporting and CI/CD integration.
+An automation framework built with **Playwright** and **TypeScript** for testing Adobe XD prototype pages. This project demonstrates professional test automation practices using the **Page Object Model** pattern, providing reliable cross-browser testing with detailed reporting and CI/CD integration.
 
 ## �  Table of Contents
 
