@@ -1,4 +1,4 @@
-# TA9 Incident Panel Automation
+# Adobe XD Prototype Testing Framework
 
 <div align="left">
 
@@ -12,7 +12,7 @@
 
 ## 🎯 Overview
 
-An automation framework built with **Playwright** and **TypeScript** for testing Adobe XD prototype pages. This project demonstrates professional test automation practices using the **Page Object Model** pattern, providing reliable cross-browser testing with detailed reporting and CI/CD integration.
+A comprehensive automation framework built with **Playwright** and **TypeScript** for testing Adobe XD prototype pages. This project demonstrates professional test automation practices using the **Page Object Model** pattern, providing reliable cross-browser testing with detailed reporting and CI/CD integration.
 
 ## �  Table of Contents
 
@@ -38,8 +38,8 @@ An automation framework built with **Playwright** and **TypeScript** for testing
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/TomerTTB/ta9-incident-panel-automation.git
-cd ta9-incident-panel-automation
+git clone https://github.com/TomerTTB/ta9-incident-panel.git
+cd ta9-incident-panel
 ```
 
 2. Install dependencies:
