@@ -1,0 +1,29 @@
+{
+  "name": "playwright-qa-automation",
+  "version": "1.0.0",
+  "description": "QA automation framework using Playwright for Adobe XD prototype testing",
+
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:ui": "playwright test --ui",
+    "install:browsers": "playwright install"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "qa",
+    "adobe-xd",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^20.19.13",
+    "typescript": "^5.9.2"
+  }
+}
